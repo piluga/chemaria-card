@@ -8,7 +8,7 @@
   "theme_color": "#2036D8",
   "orientation": "portrait",
   "related_applications": [
-    { "platform": "webapp", "url": "https://piluga.github.io/Fidelity-Card/manifest.json" }
+    { "platform": "webapp", "url": "https://piluga.github.io/chemaria-card/manifest.json" }
   ],
   "icons": [
     {
